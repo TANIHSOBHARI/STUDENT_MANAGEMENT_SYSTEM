@@ -1,13 +1,13 @@
 # JavaOopProject
 Simple Student Management System in Java (Mini Project)
 ## <p align="center"> 1. LOGIN FORM SCREENSHOT</p>
-![image](https://user-images.githubusercontent.com/120294560/207123565-19447e79-d8ed-45d8-ad02-c88bedd8effa.png)
+![image](https://github.com/user-attachments/assets/3e1fd97b-1ab5-4697-a8f0-fbb900226d54)
 
 ## <p align="center"> 2. HOME FORM SCREENSHOT</p>
 ![image](https://user-images.githubusercontent.com/120294560/207123820-c70e9122-08c3-469f-bd99-5fa9e7043129.png)
 
 ## <p align="center"> 3. ADD STUDENT SCREENSHOT</p>
-![image](https://user-images.githubusercontent.com/120294560/207124212-fb654704-4548-4f51-8e6e-b3e71e7e7b2c.png)
+![image](https://github.com/user-attachments/assets/34bc9819-ffae-4068-991e-c4ede0ff7116)
 
 ## <p align="center"> 4. SHOW STUDENT SCREENSHOT</p>
 ![image](https://user-images.githubusercontent.com/120294560/207124361-10779517-a027-4d81-beeb-34ee0bffaf36.png)

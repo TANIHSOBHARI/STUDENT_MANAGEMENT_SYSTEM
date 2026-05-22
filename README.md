@@ -1,5 +1,5 @@
-# JavaOopProject
-Simple Student Management System in Java (Mini Project)
+# Student Management System Project
+Simple Student Management System in Java
 ## <p align="center"> 1. LOGIN FORM SCREENSHOT</p>
 ![image](https://github.com/user-attachments/assets/3e1fd97b-1ab5-4697-a8f0-fbb900226d54)
 
